@@ -1,0 +1,1 @@
+Fotella is an offline-first photo organizer and editor. [Source](https://github.com/joshuadsutcliff/Fotella) · [Releases](https://github.com/joshuadsutcliff/fotella-releases/releases/latest) · [Issues](https://github.com/joshuadsutcliff/Fotella/issues)
